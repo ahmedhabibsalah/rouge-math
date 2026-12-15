@@ -164,7 +164,48 @@ export const SKIP = [
   "W...W...",
   "........",
 ];
+export const TROPHY = [
+  "WWWWWWWW",
+  "WLLLLLLW",
+  ".WLLLLW.",
+  ".WLLLLW.",
+  "..WLLW..",
+  "...WW...",
+  "..WWWW..",
+  ".WWWWWW.",
+];
+export const SPEAKER_ON = [
+  "...W....",
+  "..WW..W.",
+  "WWWW.W.W",
+  "WWWW.W.W",
+  "WWWW.W.W",
+  "..WW..W.",
+  "...W....",
+  "........",
+];
 
+export const SPEAKER_OFF = [
+  "...W....",
+  "..WW....",
+  "WWWW.W.W",
+  "WWWW..W.",
+  "WWWW.W.W",
+  "..WW....",
+  "...W....",
+  "........",
+];
+
+export const PAUSE = [
+  "........",
+  ".WW..WW.",
+  ".WW..WW.",
+  ".WW..WW.",
+  ".WW..WW.",
+  ".WW..WW.",
+  ".WW..WW.",
+  "........",
+];
 /** Recolors a sprite's light pixels with `color`, keeping dark details and transparency. */
 export function tint(sprite: Sprite, color: string): Sprite {
   const canvas = document.createElement("canvas");
